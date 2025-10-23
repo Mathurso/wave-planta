@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Parque Lagoa do Guapé</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script defer src="admin.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Área do Administrador</h1>
+    </header>
+
+    <section class="admin-section">
+        <h2>Cadastrar Árvore</h2>
+        <form id="formArvore">
+            <label for="nome">Nome da Árvore:</label>
+            <input type="text" id="nome" placeholder="Ex: Ipê Amarelo" required>
+
+            <label for="descricao">Descrição:</label>
+            <textarea id="descricao" placeholder="Fale sobre a árvore..." required></textarea>
+
+            <label for="imagem">URL da Imagem:</label>
+            <input type="url" id="imagem" placeholder="https://exemplo.com/imagem.jpg" required>
+            
+            <label for="qrcode">URL do QR Code:</label>
+            <input type="url" id="qrcode" placeholder="https://exemplo.com/qrcode.png" required>
+            
+            <button type="submit">Cadastrar</button>
+        </form>
+    </section>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper">
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    <script>
+        (function(d){
+            var s = d.createElement("script");
+            // IMPORTANTE: Troque "SUA_CONTA_USERWAY_AQUI" pelo código da sua conta
+            s.setAttribute("data-account", "SUA_CONTA_USERWAY_AQUI");
+            s.setAttribute("src", "https://cdn.userway.org/widget.js");
+            (d.body || d.head).appendChild(s);
+        })(document);
+    </script>
+    <noscript>
+        Please ensure JavaScript is enabled to access the UserWay Accessibility Widget.
+    </noscript>
+    </body>
+</html>

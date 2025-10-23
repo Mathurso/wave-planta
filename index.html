@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parque Lagoa do Guapé</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo do Parque Lagoa do Guapé">
+      <h1>Parque Lagoa do Guapé</h1>
+    </div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#trilhas">Trilhas</a>
+      <a href="#contato">Contato</a>
+      <a href="admin.html" class="admin-btn">Administrador</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="banner">
+    <div class="banner-content">
+      <h2>Bem-vindo ao Parque Lagoa do Guapé 🌿</h2>
+      <p>Descubra as belezas naturais, as árvores nativas e a história do parque mais verde da cidade.</p>
+      <a href="#trilhas" class="btn">Explorar Trilhas</a>
+    </div>
+  </section>
+
+  
+
+    <section id="trilhas" class="trilhas">
+        <h2>🌱 Conheça as Espécies</h2>
+        <p class="sub-text">Clique nas árvores para ver sua descrição e acessar o QR Code!</p>
+        <div class="arvores-container" id="arvoresContainer">
+            </div>
+    </section>
+  </section>
+
+  <footer id="contato">
+    <p>© 2025 Parque Lagoa do Guapé — Desenvolvido com 💚 pela equipe do projeto.</p>
+  </footer>
+
+  <!-- VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <!-- UserWay (Acessibilidade) -->
+  <script>
+    (function(d){
+      var s = d.createElement("script");
+      s.setAttribute("data-account", "YOUR-USERWAY-ACCOUNT-ID");
+      s.setAttribute("src", "https://cdn.userway.org/widget.js");
+      (d.body || d.head).appendChild(s);
+    })(document);
+  </script>
+</body>
+</html>
